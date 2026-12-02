@@ -1,0 +1,1099 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acroza&#39;s Evening Sanctuary — Complete Experience</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Gelasio:ital,wght@0,500;0,600;0,700;1,500&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Lato:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'dark-surface': '#080F1E',
+            'dark-surface-dim': '#060B16',
+            'dark-surface-container-low': '#0E1930',
+            'dark-surface-container': '#14213D',
+            'dark-surface-container-high': '#1D2E52',
+            'dark-surface-container-highest': '#273D6B',
+            'dark-on-surface': '#F4EDE0',
+            'dark-on-surface-variant': '#B8C6EE',
+            'dark-outline': '#6E7D9E',
+            'dark-outline-variant': '#2A395B',
+            'accent': '#C8A355',
+            'accent-soft': '#E5CE94',
+            'on-accent': '#0B1426',
+            'paper': '#F7F0E3',
+            'paper-dim': '#EAE0CE',
+            'on-paper': '#192236',
+            'on-paper-muted': '#4D5A75',
+          },
+          fontFamily: {
+            display: ['Cinzel', 'Gelasio', 'Georgia', 'serif'],
+            headline: ['Gelasio', 'Georgia', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            label: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['3.25rem', { lineHeight: '1.08', letterSpacing: '-0.02em', fontWeight: '700' }],
+            'display-lg-mobile': ['2.25rem', { lineHeight: '1.10', letterSpacing: '-0.02em', fontWeight: '700' }],
+            'headline-lg': ['2.0rem', { lineHeight: '1.15', letterSpacing: '-0.015em', fontWeight: '600' }],
+            'headline-lg-mobile': ['1.625rem', { lineHeight: '1.20', letterSpacing: '-0.01em', fontWeight: '600' }],
+            'headline-md': ['1.5rem', { lineHeight: '1.25', letterSpacing: '-0.01em', fontWeight: '600' }],
+            'title-lg': ['1.25rem', { lineHeight: '1.30', fontWeight: '600' }],
+            'body-lg': ['1.125rem', { lineHeight: '1.65', fontWeight: '400' }],
+            'body-md': ['0.9375rem', { lineHeight: '1.60', fontWeight: '400' }],
+            'label-lg': ['0.875rem', { lineHeight: '1.25', letterSpacing: '0.02em', fontWeight: '600' }],
+            'mono-sm': ['0.8125rem', { lineHeight: '1.40', letterSpacing: '0.08em', fontWeight: '500' }],
+            'mono-xs': ['0.75rem', { lineHeight: '1.40', letterSpacing: '0.06em', fontWeight: '500' }],
+          },
+          spacing: {
+            'section': '4rem',
+            'gutter-xl': '2.5rem',
+            'gutter-lg': '1.5rem',
+            'gutter-md': '1rem',
+            'gutter-sm': '0.5rem',
+            'gutter-xs': '0.25rem',
+          },
+          borderRadius: {
+            xs: '4px',
+            sm: '8px',
+            md: '12px',
+            full: '9999px',
+          },
+          transitionDuration: {
+            'state-change': '200ms',
+            'document-unfold': '400ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+            'document-unfold': 'cubic-bezier(0.22, 1, 0.36, 1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .cinematic-vignette {
+      background-image: radial-gradient(ellipse 85% 65% at 50% 15%, rgba(29, 46, 82, 0.36) 0%, rgba(8, 15, 30, 0) 70%);
+    }
+    .paper-texture {
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(200, 163, 85, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(25, 34, 54, 0.04) 0%, transparent 50%);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes gentleRain {
+      0% { background-position: 0 0, 12px -40px; }
+      100% { background-position: -18px 240px, -6px 200px; }
+    }
+    .rain-backdrop {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.24;
+      background-image:
+        repeating-linear-gradient(100deg, transparent 0px, transparent 36px, rgba(141, 158, 194, 0.16) 36px, rgba(141, 158, 194, 0.16) 37px),
+        repeating-linear-gradient(100deg, transparent 0px, transparent 60px, rgba(200, 163, 85, 0.09) 60px, rgba(200, 163, 85, 0.09) 61px);
+      background-size: 160px 240px, 220px 240px;
+      animation: gentleRain 2.8s linear infinite;
+    }
+
+    @keyframes breathePulse {
+      0%, 100% { transform: scale(0.9); opacity: 0.45; }
+      50% { transform: scale(1.18); opacity: 0.95; }
+    }
+    .breathing-active { animation: breathePulse 6s ease-in-out infinite; }
+
+    @keyframes stirSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .stir-animating { animation: stirSpin 0.9s cubic-bezier(0.22, 1, 0.36, 1) 1; }
+
+    @keyframes candleFlicker {
+      0%, 100% { opacity: 0.72; transform: scale(1); }
+      50% { opacity: 0.96; transform: scale(1.06); }
+    }
+    .candle-shimmer { animation: candleFlicker 2.8s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rain-backdrop, .breathing-active, .stir-animating, .candle-shimmer { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+
+  <div class="rain-backdrop" aria-hidden="true"></div>
+  <div id="storm-flash" class="fixed inset-0 pointer-events-none z-0 opacity-0 transition-opacity duration-300" style="background: radial-gradient(ellipse 90% 60% at 50% 0%, rgba(184, 198, 238, 0.16), transparent 70%);" aria-hidden="true"></div>
+  <canvas id="gold-particles" class="fixed inset-0 pointer-events-none z-40" aria-hidden="true"></canvas>
+
+  <div class="min-h-[1024px] cinematic-vignette flex flex-col relative z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Sticky Header & Room Switcher -->
+    <header class="sticky top-0 z-30 border-b border-dark-outline-variant/60 bg-dark-surface/95">
+      <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-2 h-2 rounded-full bg-accent shrink-0 inline-block" aria-hidden="true"></span>
+          <span class="font-mono text-mono-sm text-accent-soft uppercase whitespace-nowrap" data-design-text-token="mono-sm">
+            ROO × ACROZA
+          </span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="audio-toggle-btn" type="button" aria-label="Mute or unmute ambient sounds" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline-variant bg-dark-surface-container text-accent-soft font-mono text-mono-xs uppercase shrink-0 whitespace-nowrap transition-colors duration-state-change hover:border-accent hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span id="audio-icon" class="material-symbols-outlined text-base" aria-hidden="true">volume_up</span>
+            <span id="audio-label" data-design-text-token="mono-xs">Sound On</span>
+          </button>
+
+          <button id="global-reset-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface-variant font-mono text-mono-xs uppercase shrink-0 whitespace-nowrap transition-colors duration-state-change hover:border-accent hover:text-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">replay</span>
+            <span data-design-text-token="mono-xs">Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <nav aria-label="Evening Sanctuary Rooms" class="border-t border-dark-outline-variant/40 bg-dark-surface-dim/80">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xs flex items-center gap-gutter-xs overflow-x-auto no-scrollbar" role="tablist">
+          <span class="font-mono text-mono-xs text-dark-on-surface-variant uppercase whitespace-nowrap shrink-0 mr-gutter-xs hidden sm:inline">Sanctuary:</span>
+          <button type="button" role="tab" data-room="dossier" aria-selected="true" class="room-tab inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-accent bg-accent/15 text-accent-soft font-mono text-mono-xs uppercase whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">folder_open</span>
+            <span>Dossier</span>
+          </button>
+          <button type="button" role="tab" data-room="window" aria-selected="false" class="room-tab inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-dark-outline-variant/70 bg-dark-surface-container text-dark-on-surface-variant font-mono text-mono-xs uppercase whitespace-nowrap shrink-0 transition-colors hover:border-accent hover:text-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">water_drop</span>
+            <span>Rainy Window</span>
+          </button>
+          <button type="button" role="tab" data-room="coffee" aria-selected="false" class="room-tab inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-dark-outline-variant/70 bg-dark-surface-container text-dark-on-surface-variant font-mono text-mono-xs uppercase whitespace-nowrap shrink-0 transition-colors hover:border-accent hover:text-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">local_cafe</span>
+            <span>White Mocha</span>
+          </button>
+          <button type="button" role="tab" data-room="fireplace" aria-selected="false" class="room-tab inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-dark-outline-variant/70 bg-dark-surface-container text-dark-on-surface-variant font-mono text-mono-xs uppercase whitespace-nowrap shrink-0 transition-colors hover:border-accent hover:text-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">local_fire_department</span>
+            <span>Fireplace</span>
+          </button>
+          <button type="button" role="tab" data-room="letter" aria-selected="false" class="room-tab inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full border border-dark-outline-variant/70 bg-dark-surface-container text-dark-on-surface-variant font-mono text-mono-xs uppercase whitespace-nowrap shrink-0 transition-colors hover:border-accent hover:text-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">mail</span>
+            <span>Roo&#39;s Letter</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 w-full max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl md:py-section flex flex-col gap-section">
+
+      <!-- ========================================================= -->
+      <!-- PANEL 1: OPERATION PROUD OF YOU DOSSIER                   -->
+      <!-- ========================================================= -->
+      <section id="panel-dossier" class="room-panel flex flex-col gap-section" role="tabpanel">
+        <div class="flex flex-col items-start gap-gutter-xl">
+          <div class="w-full rounded-sm border border-accent/35 bg-dark-surface-container-low p-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md font-mono text-mono-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="text-accent-soft uppercase" data-design-text-token="mono-sm">CONFIDENTIAL PERSONAL FILE</span>
+                <span class="text-dark-on-surface-variant" data-design-text-token="mono-sm">SUBJECT: <strong class="text-dark-on-surface font-semibold">ACROZA</strong></span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs sm:text-right">
+                <span class="text-dark-on-surface-variant" data-design-text-token="mono-sm">PREPARED BY: <strong class="text-dark-on-surface font-semibold">ROO</strong></span>
+                <span class="text-accent uppercase" data-design-text-token="mono-sm">MISSION STATUS: COMPLETED</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md max-w-2xl">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              OPERATION: <span class="text-accent-soft">PROUD OF YOU</span>
+            </h1>
+            <div class="flex flex-col gap-gutter-sm">
+              <p class="font-body text-body-lg text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                Today&#39;s mission wasn&#39;t small. There were pages to prepare, details to think through, decisions to make, and a future you kept showing up for.
+              </p>
+              <p class="font-body text-body-lg text-dark-on-surface text-pretty" data-design-text-token="body-lg">
+                This little file is dedicated to the effort you put in today.
+              </p>
+            </div>
+          </div>
+
+          <button id="open-file-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-accent text-on-accent rounded-sm font-label text-label-lg tracking-wider uppercase transition-transform duration-state-change hover:bg-accent-soft hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-soft shadow-lg">
+            <span data-design-text-token="label-lg">OPEN YOUR PERSONAL FILE</span>
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+
+        <div id="dossier-workspace" class="hidden flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <article class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-accent-soft uppercase" data-design-text-token="mono-xs">RECORD 01 // EFFORT</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Showing Up in the Rain</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Even when the day was cold and long, you stayed steady, kept your focus, and finished what you started.
+              </p>
+            </article>
+            <article class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-accent-soft uppercase" data-design-text-token="mono-xs">RECORD 02 // CARE</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Quiet Excellence</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Every detail you refined today mattered. You didn&#39;t just get through it—you cared about doing it well.
+              </p>
+            </article>
+            <article class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-accent-soft uppercase" data-design-text-token="mono-xs">RECORD 03 // REST</span>
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Permission to Unwind</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Now the desk is cleared. Step into your evening sanctuary—warm lamp, White Mocha, fireplace, and Roo&#39;s letter await.
+              </p>
+            </article>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" data-goto-room="window" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase hover:bg-accent-soft transition-colors">
+              <span>ENTER RAINY SANCTUARY</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- PANEL 2: RAINY WINDOW & EGYPT WEATHER                     -->
+      <!-- ========================================================= -->
+      <section id="panel-window" class="room-panel hidden flex-col gap-gutter-xl" role="tabpanel">
+        <div class="flex flex-col gap-gutter-md max-w-2xl">
+          <span class="font-mono text-mono-sm text-accent-soft uppercase" data-design-text-token="mono-sm">
+            SANCTUARY // AFTER A LONG RAINY COLD DAY
+          </span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            COME IN FROM THE COLD, <span class="text-accent-soft">ACROZA.</span>
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            The rain and cold are outside now. Light the warm lamp, draw the curtains, hold your White Mocha, and take a slow breath—tonight is for resting.
+          </p>
+
+          <div class="mt-gutter-xs rounded-sm border border-dark-outline-variant bg-dark-surface-container px-gutter-md py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-accent text-lg shrink-0" aria-hidden="true">rainy</span>
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-xs text-accent-soft uppercase" data-design-text-token="mono-xs">EGYPT WEATHER TODAY</span>
+                <span id="egypt-weather-readout" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">
+                  Cairo, Egypt · 16°C · Cool Rain &amp; Evening Breeze
+                </span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0" role="group" aria-label="Select city in Egypt">
+              <button type="button" data-egypt-city="cairo" aria-pressed="true" class="egypt-city-btn px-gutter-sm py-1 rounded-full border border-accent bg-dark-surface-container-high font-mono text-mono-xs text-accent-soft uppercase transition-colors hover:border-accent" data-design-text-token="mono-xs">Cairo</button>
+              <button type="button" data-egypt-city="alexandria" aria-pressed="false" class="egypt-city-btn px-gutter-sm py-1 rounded-full border border-dark-outline-variant bg-dark-surface-dim font-mono text-mono-xs text-dark-on-surface-variant uppercase transition-colors hover:border-accent" data-design-text-token="mono-xs">Alexandria</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg md:p-gutter-xl shadow-2xl">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-6 flex flex-col items-center gap-gutter-md">
+              <div class="w-full rounded-sm border border-dark-outline-variant bg-dark-surface-dim p-gutter-sm flex flex-col items-center gap-gutter-sm relative overflow-hidden">
+                <div class="relative w-full rounded-xs overflow-hidden border border-accent/25">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBJx1R6r7EGfiGPhuoJfnKwdLHLe4rzXf5XylNJHMdVFmEHuVGfU8H3hp9ZKWgurpkhotX-rOaXV3l4ioZROfpqqTEUupcHa6O-B7Ua0BKoTYeKXP9YAEHmwZzrMm68fFgWy93nfwoZcOaL92cVJ0WQGtTw89pUZCUSt5o9QO8UT3Dmobfjhwpma_3OpFCrAeD3W_xRpKk5UhRD-1m0XlZDsUPfkls_VZEl81rqmds0t61cf6p6gFUStXm" alt="Cozy midnight-navy wooden window covered in raindrops with a glowing brass desk lamp and ceramic mug" class="w-full h-auto block select-none">
+                  <div id="win-lamp-aura" class="absolute inset-0 pointer-events-none opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle at 22% 48%, rgba(255, 210, 125, 0.52), rgba(229, 168, 92, 0.18) 38%, transparent 65%); mix-blend-mode: screen;"></div>
+                  <div id="win-candle-aura" class="absolute inset-0 pointer-events-none opacity-0 transition-opacity duration-500" style="background: radial-gradient(ellipse 70% 60% at 35% 78%, rgba(229, 206, 148, 0.28), transparent 65%); mix-blend-mode: screen;"></div>
+                  <div id="win-curtain-left" class="absolute top-0 bottom-0 left-0 w-1/4 pointer-events-none opacity-85 transition-transform duration-500 origin-left" style="background: linear-gradient(90deg, #091121 0%, #162442 75%, rgba(22, 36, 66, 0) 100%); transform: scaleX(0.15);"></div>
+                  <div id="win-curtain-right" class="absolute top-0 bottom-0 right-0 w-1/4 pointer-events-none opacity-85 transition-transform duration-500 origin-right" style="background: linear-gradient(270deg, #091121 0%, #162442 75%, rgba(22, 36, 66, 0) 100%); transform: scaleX(0.15);"></div>
+                  <canvas id="window-fx-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                  <div id="win-breathe-ring" class="absolute pointer-events-none rounded-full border border-accent-soft/80 opacity-0 transition-opacity duration-500" style="left: 44%; top: 26%; width: 22%; aspect-ratio: 1;"></div>
+                  <span id="win-mug-heart" class="absolute pointer-events-none text-accent-soft text-lg opacity-0" style="left: 38%; top: 72%;">♥</span>
+                  <button id="win-lamp-hit" type="button" aria-label="Toggle lamp" class="absolute cursor-pointer rounded-full bg-transparent" style="left: 15%; top: 38%; width: 15%; height: 34%;"></button>
+                  <button id="win-mug-hit" type="button" aria-label="Hold or sip mug" class="absolute cursor-pointer rounded-full bg-transparent" style="left: 30%; top: 74%; width: 16%; height: 18%;"></button>
+                  <button id="win-glass-hit" type="button" aria-label="Click window for thunder" class="absolute cursor-pointer bg-transparent" style="left: 36%; top: 6%; width: 60%; height: 64%;"></button>
+                </div>
+                <span id="win-status" class="font-mono text-mono-xs text-accent-soft uppercase text-center" data-design-text-token="mono-xs">COLD RAIN OUTSIDE — CLICK OBJECTS OR CONTROLS</span>
+              </div>
+
+              <div class="w-full flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-mono text-mono-xs text-dark-on-surface-variant uppercase">
+                  <span>SANCTUARY WARMTH</span>
+                  <span id="win-warmth-pct" class="tabular-nums text-accent-soft">0%</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-dark-surface-dim overflow-hidden border border-dark-outline-variant/50">
+                  <div id="win-warmth-bar" class="h-full bg-accent rounded-full transition-transform duration-document-unfold origin-left" style="transform: scaleX(0);"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-6 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-accent-soft uppercase">EVENING RITUAL // CLICK TO UNWIND</span>
+              <button id="btn-win-lamp" type="button" aria-pressed="false" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">light</span><span class="font-label text-label-lg">Turn On Warm Lamp</span></span>
+                <span class="status-tag font-mono text-mono-xs text-dark-on-surface-variant uppercase">OFF</span>
+              </button>
+              <button id="btn-win-candle" type="button" aria-pressed="false" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">local_fire_department</span><span class="font-label text-label-lg">Light Warm Candle</span></span>
+                <span class="status-tag font-mono text-mono-xs text-dark-on-surface-variant uppercase">UNLIT</span>
+              </button>
+              <button id="btn-win-curtains" type="button" aria-pressed="false" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">curtains</span><span class="font-label text-label-lg">Draw the Curtains</span></span>
+                <span class="status-tag font-mono text-mono-xs text-dark-on-surface-variant uppercase">OPEN</span>
+              </button>
+              <button id="btn-win-mocha" type="button" aria-pressed="false" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">local_cafe</span><span class="font-label text-label-lg">Hold White Mocha</span></span>
+                <span class="status-tag font-mono text-mono-xs text-dark-on-surface-variant uppercase">ON DESK</span>
+              </button>
+              <button id="btn-win-sip" type="button" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">favorite</span><span class="font-label text-label-lg">Sip Mocha</span></span>
+                <span id="win-sip-tag" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">0 / 4 SIPS</span>
+              </button>
+              <button id="btn-win-breathe" type="button" class="w-full px-gutter-xl py-gutter-md bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase hover:bg-accent-soft transition-colors flex items-center justify-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">air</span>
+                <span id="win-breathe-label">BREATHE &amp; REST</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- PANEL 3: WHITE MOCHA COFFEE STATION                       -->
+      <!-- ========================================================= -->
+      <section id="panel-coffee" class="room-panel hidden flex-col gap-gutter-xl" role="tabpanel">
+        <div class="flex flex-col gap-gutter-md max-w-2xl">
+          <span class="font-mono text-mono-sm text-accent-soft uppercase" data-design-text-token="mono-sm">EVENING PROTOCOL // RAINY NIGHT REST</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            REST AFTER THE RAIN, <span class="text-accent-soft">ACROZA.</span>
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Brew yourself a warm White Mocha right here, take a breath, and let tonight be quiet.
+          </p>
+        </div>
+
+        <div class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg md:p-gutter-xl shadow-2xl flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-6 flex flex-col items-center gap-gutter-md">
+              <div class="w-full rounded-sm border border-dark-outline-variant bg-dark-surface-dim p-gutter-sm flex flex-col items-center gap-gutter-sm relative overflow-hidden">
+                <div class="relative w-full rounded-xs overflow-hidden border border-accent/25">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGsZSAT4tQ3Ax96XDiOePRUROllQQ1lw0YkzJ0VEHFcxDXFJCxaYZ0BU-RyZcL7GU52d8FKnwcCskkXKntmfa0ygad2iClOEQOSCNMzxX5KqqjYWMssEVCC0neVVhViOdy6GvFEc70Z5Z6tOMwCZDpNWg3pSUkX8X1_9JczwyDMZ4xVAI-aCAXltA4kS7eBrV0miDQFuHWFvfhyGYblat8GdHgDsYSF3U-74DIKskSyBvp03_EQZxoHRumWrHVK2IR9ao" alt="Warm cream ceramic mug with antique gold rim beside a rain-streaked midnight window" class="w-full h-auto block select-none">
+                  <div id="mug-liquid-overlay" class="absolute pointer-events-none opacity-0 transition-opacity duration-500" style="left: 40.5%; top: 50.5%; width: 18%; height: 6.5%; border-radius: 50%; overflow: hidden;">
+                    <div id="coffee-surface" class="w-full h-full rounded-full transition-all duration-500" style="background: radial-gradient(ellipse at 50% 45%, #D8B994 0%, #B48A60 75%, #7E5634 100%);"></div>
+                    <svg viewBox="0 0 100 40" class="absolute inset-0 w-full h-full pointer-events-none">
+                      <path id="milk-swirl" d="M22 20 C34 10, 66 10, 78 20 C64 30, 36 30, 26 22" fill="none" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round" opacity="0" style="transform-box: fill-box; transform-origin: center;"></path>
+                      <path id="foam-heart" d="M50 30 C42 22, 34 22, 34 15 C34 11, 39 9, 44 13 C46 15, 48 17, 50 19 C52 17, 54 15, 56 13 C61 9, 66 11, 66 15 C66 22, 58 22, 50 30 Z" fill="#FFF8EC" opacity="0"></path>
+                    </svg>
+                  </div>
+                  <canvas id="coffee-fx-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                  <button id="coffee-mug-hit" type="button" aria-label="Click mug to take a sip" class="absolute cursor-pointer rounded-full bg-transparent" style="left: 38%; top: 48%; width: 25%; height: 32%;"></button>
+                  <button id="coffee-win-hit" type="button" aria-label="Click window for thunder" class="absolute cursor-pointer bg-transparent" style="left: 65%; top: 5%; width: 33%; height: 62%;"></button>
+                </div>
+                <span id="cup-status-badge" class="font-mono text-mono-xs text-accent-soft uppercase text-center">EMPTY MUG — READY TO BREW</span>
+              </div>
+
+              <div class="w-full flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-mono text-mono-xs text-dark-on-surface-variant uppercase">
+                  <span>EVENING WARMTH</span>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span id="coffee-temp" class="tabular-nums text-dark-on-surface-variant">22°C</span>
+                    <span id="coffee-warmth-pct" class="tabular-nums text-accent-soft">0%</span>
+                  </div>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-dark-surface-dim overflow-hidden border border-dark-outline-variant/50">
+                  <div id="coffee-warmth-bar" class="h-full bg-accent rounded-full transition-transform duration-document-unfold origin-left" style="transform: scaleX(0);"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-xs text-accent-soft uppercase">01 // POUR YOUR COFFEE</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-brew="white mocha" class="brew-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent hover:text-accent-soft">White Mocha</button>
+                  <button type="button" data-brew="espresso" class="brew-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent hover:text-accent-soft">Espresso</button>
+                  <button type="button" data-brew="drip" class="brew-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent hover:text-accent-soft">Warm Drip</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-xs text-accent-soft uppercase">02 // MAKE IT YOURS</span>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                  <button id="btn-add-milk" type="button" disabled class="addon-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent disabled:opacity-40 disabled:pointer-events-none">+ Milk</button>
+                  <button id="btn-add-sugar" type="button" disabled class="addon-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent disabled:opacity-40 disabled:pointer-events-none">+ Sugar</button>
+                  <button id="btn-add-heart" type="button" disabled class="addon-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent disabled:opacity-40 disabled:pointer-events-none">+ Heart ♥</button>
+                  <button id="btn-stir" type="button" disabled class="addon-btn px-gutter-sm py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface font-label text-label-lg whitespace-nowrap hover:border-accent disabled:opacity-40 disabled:pointer-events-none">Stir</button>
+                </div>
+              </div>
+
+              <div class="pt-gutter-sm border-t border-dark-outline-variant/60 flex flex-col gap-gutter-sm">
+                <button id="btn-take-sip" type="button" disabled class="px-gutter-lg py-gutter-md rounded-sm border border-accent/50 bg-dark-surface-container-high text-accent-soft font-label text-label-lg uppercase hover:border-accent disabled:opacity-40 disabled:pointer-events-none">TAKE A SIP (0/3)</button>
+                <button id="btn-enjoy-coffee" type="button" disabled class="px-gutter-xl py-gutter-md bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase hover:bg-accent-soft disabled:opacity-40 disabled:pointer-events-none">ENJOY YOUR COFFEE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <article id="cozy-rest-note" class="hidden bg-paper text-on-paper paper-texture rounded-sm border-2 border-accent/60 p-gutter-lg md:p-gutter-xl shadow-2xl">
+          <div class="border border-accent/30 p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-xs text-on-paper-muted uppercase">EVENING NOTE // ROO TO ACROZA</span>
+            <h2 class="font-headline text-headline-md text-on-paper">The paper is done. Tonight is yours.</h2>
+            <p class="font-body text-body-lg text-on-paper max-w-prose">
+              You worked through the rain today, Acroza. Now close your laptop, listen to the rain outside, and enjoy your warm White Mocha—you&#39;ve earned every quiet minute of rest tonight.
+            </p>
+            <p class="font-headline text-title-lg italic text-on-paper pt-gutter-sm border-t border-paper-dim">Always in your corner, Roo ♥</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- PANEL 4: COZY FIREPLACE & HEARTH                          -->
+      <!-- ========================================================= -->
+      <section id="panel-fireplace" class="room-panel hidden flex-col gap-gutter-xl" role="tabpanel">
+        <div class="flex flex-col gap-gutter-md max-w-2xl">
+          <span class="font-mono text-mono-sm text-accent-soft uppercase" data-design-text-token="mono-sm">HEARTHSIDE // WARMTH FOR AKRAM</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            SIT BY THE FIRE, <span class="text-accent-soft">ACROZA.</span>
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Put another log on the fire, listen to the warm crackle of the embers, and let the chill of the day melt away.
+          </p>
+        </div>
+
+        <div class="rounded-sm border border-accent/35 bg-dark-surface-container p-gutter-lg md:p-gutter-xl shadow-2xl">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-6 flex flex-col items-center gap-gutter-md">
+              <div class="w-full rounded-sm border border-dark-outline-variant bg-dark-surface-dim p-gutter-sm flex flex-col items-center gap-gutter-sm relative overflow-hidden">
+                <div class="relative w-full rounded-xs overflow-hidden border border-accent/25">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOjvsjILejA4f8A2_A3BlDkJVzk3AWX0v9SL8GPwCihS1QMkyiL-Ci8OtGQkcmmMozU5ge286myx3KNPA9NrDLmHwq40EJ_sfLyX6BEIOmOP4m3ykhDlpmBqH3VdIn8AJrHHzJIQpCQW9U3pIMw_VNXBZVtuklScaGYGIM2EfM_aGE-hy-Dkwrh5WZUuflCfMdlDr4RFSn8vN0lK4c6ed0wPvZzf5Yz39_OUJ_bOkLCdi9OLAk5hLV25uNn5oyRA" alt="Cozy midnight-navy and brass stone fireplace with glowing embers and firewood basket" class="w-full h-auto block select-none">
+                  <div id="fire-aura" class="absolute inset-0 pointer-events-none opacity-45 transition-opacity duration-500" style="background: radial-gradient(ellipse 46% 38% at 50% 60%, rgba(255, 168, 76, 0.42), rgba(229, 107, 42, 0.14) 55%, transparent 78%); mix-blend-mode: screen;"></div>
+                  <div id="candle-shimmer" class="candle-shimmer absolute pointer-events-none opacity-75 transition-opacity duration-500" style="left: 25%; top: 10%; width: 16%; height: 24%; background: radial-gradient(circle, rgba(255, 224, 150, 0.45), transparent 70%); mix-blend-mode: screen;"></div>
+                  <div id="flying-log" class="absolute pointer-events-none opacity-0" style="left: 12%; top: 68%; width: 16%; height: 6%; border-radius: 9999px; background: linear-gradient(90deg, #4E301D, #8A522F, #5C3822); border: 1px solid #C8A355;"></div>
+                  <canvas id="hearth-sparks-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                  <button id="wood-basket-hit" type="button" aria-label="Click basket to put wood in fire" class="absolute cursor-pointer rounded-sm bg-transparent" style="left: 8%; top: 58%; width: 22%; height: 26%;"></button>
+                  <button id="flame-group" type="button" aria-label="Hold or click flames to fan" class="absolute cursor-pointer rounded-sm bg-transparent" style="left: 38%; top: 44%; width: 24%; height: 30%;"></button>
+                  <button id="mantel-candles-hit" type="button" aria-label="Click mantel candles" class="absolute cursor-pointer rounded-full bg-transparent" style="left: 26%; top: 14%; width: 14%; height: 20%;"></button>
+                </div>
+                <span id="hearth-status" class="font-mono text-mono-xs text-accent-soft uppercase text-center">1 LOG BURNING — ADD WOOD TO WARM UP</span>
+              </div>
+
+              <div class="w-full flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between font-mono text-mono-xs text-dark-on-surface-variant uppercase">
+                  <span>HEARTH WARMTH</span>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span id="hearth-temp" class="tabular-nums text-dark-on-surface-variant">23°C</span>
+                    <span id="hearth-warmth-pct" class="tabular-nums text-accent-soft">20%</span>
+                  </div>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-dark-surface-dim overflow-hidden border border-dark-outline-variant/50">
+                  <div id="hearth-warmth-bar" class="h-full bg-accent rounded-full transition-transform duration-document-unfold origin-left" style="transform: scaleX(0.2);"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-6 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-accent-soft uppercase">TEND THE FIRE // ACROZA&#39;S HEARTH</span>
+              <button id="btn-add-wood" type="button" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">forest</span><span class="font-label text-label-lg">Put Wood in Fire</span></span>
+                <span id="wood-count-tag" class="font-mono text-mono-xs text-accent-soft uppercase">1 / 5 LOGS</span>
+              </button>
+              <button id="btn-stoke-fire" type="button" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">local_fire_department</span><span class="font-label text-label-lg">Stoke the Embers</span></span>
+                <span class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">SPARKS</span>
+              </button>
+              <button id="btn-fan-fire" type="button" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">air</span><span class="font-label text-label-lg">Fan the Flames</span></span>
+                <span id="fan-tag" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">HOLD / TAP</span>
+              </button>
+              <button id="btn-hearth-rain" type="button" aria-pressed="false" class="w-full px-gutter-lg py-gutter-sm rounded-sm border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface flex items-center justify-between gap-gutter-md hover:border-accent">
+                <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-accent text-xl" aria-hidden="true">rainy</span><span class="font-label text-label-lg">Rain Outside</span></span>
+                <span id="hearth-rain-tag" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">OFF</span>
+              </button>
+              <button id="btn-hearth-rest" type="button" class="w-full px-gutter-xl py-gutter-md bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase hover:bg-accent-soft transition-colors flex items-center justify-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">favorite</span>
+                <span>FEEL THE WARMTH</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <article id="hearth-note-card" class="hidden bg-paper text-on-paper paper-texture rounded-sm border-2 border-accent/60 p-gutter-lg md:p-gutter-xl shadow-2xl">
+          <div class="border border-accent/30 p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-xs text-on-paper-muted uppercase">BY THE FIRE // ROO TO AKRAM</span>
+            <h2 class="font-headline text-headline-md text-on-paper">Warmth, peace, and zero pressure tonight.</h2>
+            <p class="font-body text-body-lg text-on-paper max-w-prose">
+              Let the fire crackle, Acroza. Every log on this hearth is a reminder that you are cared for, appreciated, and never walking through cold days alone.
+            </p>
+            <p class="font-headline text-title-lg italic text-on-paper pt-gutter-sm border-t border-paper-dim">Always by your side, Roo ♥</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- PANEL 5: FINAL LETTER FROM ROO                            -->
+      <!-- ========================================================= -->
+      <section id="panel-letter" class="room-panel hidden flex-col gap-gutter-xl" role="tabpanel">
+        <article class="bg-paper text-on-paper paper-texture rounded-sm border-2 border-accent/60 p-gutter-lg md:p-gutter-xl shadow-2xl">
+          <div class="border border-accent/30 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-md border-b border-paper-dim font-mono text-mono-xs text-on-paper-muted uppercase">
+              <span>PERSONAL LETTER // FINAL TRANSMISSION</span>
+              <span>TO: ACROZA · FROM: ROO</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-paper">I&#39;M SO PROUD OF YOU, ACROZA.</h1>
+            <div class="flex flex-col gap-gutter-md font-body text-body-lg text-on-paper max-w-prose">
+              <p>If you&#39;re reading this at the end of a long, rainy day, I want you to pause and let yourself feel how much you&#39;ve accomplished.</p>
+              <p>You didn&#39;t give up when things felt heavy. You showed up with patience, care, and quiet strength—and I noticed every bit of it.</p>
+              <p>Tonight, there is nothing left to prove. Put your feet up, keep your White Mocha close, stay warm by the fire, and rest easy.</p>
+            </div>
+            <div class="pt-gutter-md border-t border-paper-dim flex flex-wrap items-center justify-between gap-gutter-md">
+              <p class="font-headline text-title-lg italic text-on-paper">With all my love, Roo ♥</p>
+              <button id="btn-celebrate-letter" type="button" class="px-gutter-lg py-gutter-sm bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase hover:bg-accent-soft transition-colors">CELEBRATE TONIGHT ♥</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Shared Signature Footer -->
+      <footer class="pt-gutter-lg pb-gutter-xl border-t border-dark-outline-variant/40 text-center flex flex-col items-center gap-gutter-sm">
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+          YOU DON&#39;T HAVE TO EARN MY PRIDE.
+        </h2>
+        <p class="font-mono text-mono-xs text-accent uppercase" data-design-text-token="mono-xs">
+          YOUR ROO. ALWAYS IN YOUR CORNER.
+        </p>
+        <p class="font-headline text-title-lg text-dark-on-surface-variant" data-design-text-token="title-lg">
+          ROO × ACROZA ♥
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let isMuted = false;
+      let audioCtx = null;
+      let rainGain = null;
+      let fireGain = null;
+      let audioStarted = false;
+
+      function ensureAudio() {
+        if (isMuted) return null;
+        try {
+          if (!audioCtx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return null;
+            audioCtx = new AC();
+          }
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          if (!audioStarted) {
+            audioStarted = true;
+            const len = audioCtx.sampleRate * 3;
+            const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+            const data = buf.getChannelData(0);
+            let last = 0;
+            for (let i = 0; i < len; i++) {
+              const w = Math.random() * 2 - 1;
+              data[i] = (last + 0.02 * w) / 1.02;
+              last = data[i];
+              data[i] *= 1.6;
+            }
+            const rainSrc = audioCtx.createBufferSource();
+            rainSrc.buffer = buf;
+            rainSrc.loop = true;
+            const bp = audioCtx.createBiquadFilter();
+            bp.type = 'bandpass';
+            bp.frequency.value = 1050;
+            bp.Q.value = 0.6;
+            rainGain = audioCtx.createGain();
+            rainGain.gain.value = 0.08;
+            rainSrc.connect(bp);
+            bp.connect(rainGain);
+            rainGain.connect(audioCtx.destination);
+            rainSrc.start();
+
+            const fireSrc = audioCtx.createBufferSource();
+            fireSrc.buffer = buf;
+            fireSrc.loop = true;
+            const lp = audioCtx.createBiquadFilter();
+            lp.type = 'lowpass';
+            lp.frequency.value = 320;
+            fireGain = audioCtx.createGain();
+            fireGain.gain.value = 0.0001;
+            fireSrc.connect(lp);
+            lp.connect(fireGain);
+            fireGain.connect(audioCtx.destination);
+            fireSrc.start();
+          }
+          return audioCtx;
+        } catch (e) { return null; }
+      }
+
+      function playTone(freq, dur, gainVal) {
+        const ac = ensureAudio();
+        if (!ac || isMuted) return;
+        const now = ac.currentTime;
+        const osc = ac.createOscillator();
+        const g = ac.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.0001, now);
+        g.gain.exponentialRampToValueAtTime(gainVal || 0.03, now + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + (dur || 0.35));
+        osc.connect(g);
+        g.connect(ac.destination);
+        osc.start(now);
+        osc.stop(now + (dur || 0.35) + 0.05);
+      }
+
+      function triggerThunder() {
+        const flash = document.getElementById('storm-flash');
+        if (flash) {
+          flash.style.opacity = '1';
+          setTimeout(() => { flash.style.opacity = '0'; }, 180);
+        }
+        playTone(95, 0.9, 0.05);
+      }
+
+      const audioToggleBtn = document.getElementById('audio-toggle-btn');
+      const audioIcon = document.getElementById('audio-icon');
+      const audioLabel = document.getElementById('audio-label');
+      audioToggleBtn.addEventListener('click', () => {
+        isMuted = !isMuted;
+        audioToggleBtn.setAttribute('aria-pressed', String(isMuted));
+        audioIcon.textContent = isMuted ? 'volume_off' : 'volume_up';
+        audioLabel.textContent = isMuted ? 'Muted' : 'Sound On';
+        if (rainGain && audioCtx) rainGain.gain.setTargetAtTime(isMuted ? 0.0001 : 0.08, audioCtx.currentTime, 0.2);
+        if (fireGain && audioCtx) fireGain.gain.setTargetAtTime(isMuted ? 0.0001 : (activeRoom === 'fireplace' ? 0.16 : 0.0001), audioCtx.currentTime, 0.2);
+      });
+
+      // Gold particle celebration canvas
+      const goldCanvas = document.getElementById('gold-particles');
+      const goldCtx = goldCanvas.getContext('2d');
+      let goldParticles = [];
+      let goldAnimId = null;
+      function resizeGold() {
+        goldCanvas.width = window.innerWidth;
+        goldCanvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeGold);
+      resizeGold();
+
+      function launchGoldEmbers() {
+        goldParticles = [];
+        for (let i = 0; i < 40; i++) {
+          goldParticles.push({
+            x: Math.random() * goldCanvas.width,
+            y: goldCanvas.height * (0.4 + Math.random() * 0.4),
+            vx: (Math.random() - 0.5) * 1.1,
+            vy: -1.1 - Math.random() * 1.8,
+            size: 1.5 + Math.random() * 2.5,
+            alpha: 0.9,
+            decay: 0.006 + Math.random() * 0.004,
+            color: Math.random() > 0.4 ? '#E5CE94' : '#C8A355'
+          });
+        }
+        if (goldAnimId) cancelAnimationFrame(goldAnimId);
+        (function step() {
+          goldCtx.clearRect(0, 0, goldCanvas.width, goldCanvas.height);
+          goldParticles = goldParticles.filter(p => p.alpha > 0.02);
+          for (const p of goldParticles) {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.alpha -= p.decay;
+            goldCtx.save();
+            goldCtx.globalAlpha = Math.max(0, p.alpha);
+            goldCtx.fillStyle = p.color;
+            goldCtx.beginPath();
+            goldCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            goldCtx.fill();
+            goldCtx.restore();
+          }
+          if (goldParticles.length > 0) goldAnimId = requestAnimationFrame(step);
+        })();
+      }
+
+      // Room Switcher
+      let activeRoom = 'dossier';
+      const roomTabs = document.querySelectorAll('.room-tab');
+      const roomPanels = document.querySelectorAll('.room-panel');
+
+      function switchRoom(room) {
+        activeRoom = room;
+        roomTabs.forEach(t => {
+          const active = t.getAttribute('data-room') === room;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-accent', active);
+          t.classList.toggle('bg-accent/15', active);
+          t.classList.toggle('text-accent-soft', active);
+          t.classList.toggle('border-dark-outline-variant/70', !active);
+          t.classList.toggle('bg-dark-surface-container', !active);
+          t.classList.toggle('text-dark-on-surface-variant', !active);
+        });
+        roomPanels.forEach(p => {
+          const match = p.id === `panel-${room}`;
+          p.classList.toggle('hidden', !match);
+          p.classList.toggle('flex', match);
+        });
+        if (fireGain && audioCtx && !isMuted) {
+          fireGain.gain.setTargetAtTime(room === 'fireplace' ? 0.16 : 0.0001, audioCtx.currentTime, 0.25);
+        }
+        setTimeout(() => {
+          resizeWindowFx();
+          resizeCoffeeFx();
+          resizeSparks();
+        }, 30);
+        playTone(523.25, 0.22, 0.02);
+      }
+
+      roomTabs.forEach(t => t.addEventListener('click', () => switchRoom(t.getAttribute('data-room'))));
+      document.querySelectorAll('[data-goto-room]').forEach(b => b.addEventListener('click', () => switchRoom(b.getAttribute('data-goto-room'))));
+
+      // 1. Dossier
+      const openFileBtn = document.getElementById('open-file-btn');
+      const dossierWorkspace = document.getElementById('dossier-workspace');
+      openFileBtn.addEventListener('click', () => {
+        dossierWorkspace.classList.remove('hidden');
+        dossierWorkspace.classList.add('flex');
+        launchGoldEmbers();
+        playTone(659.25, 0.4, 0.03);
+      });
+
+      // 2. Rainy Window & Egypt Weather
+      const winFxCanvas = document.getElementById('window-fx-canvas');
+      const winFxCtx = winFxCanvas ? winFxCanvas.getContext('2d') : null;
+      let winDrops = [], winSteam = [];
+      let winLamp = false, winCandle = false, winCurtains = false, winMocha = false, winSips = 0;
+
+      function resizeWindowFx() {
+        if (!winFxCanvas) return;
+        winFxCanvas.width = winFxCanvas.offsetWidth || 420;
+        winFxCanvas.height = winFxCanvas.offsetHeight || 315;
+      }
+
+      function animateWindowFx() {
+        if (winFxCtx && winFxCanvas && activeRoom === 'window') {
+          const w = winFxCanvas.width, h = winFxCanvas.height;
+          winFxCtx.clearRect(0, 0, w, h);
+          if (Math.random() < 0.38) winDrops.push({ x: w * (0.35 + Math.random() * 0.62), y: h * 0.05, vy: 1.6 + Math.random() * 1.4, len: 7 + Math.random() * 10, a: 0.45 });
+          winDrops = winDrops.filter(d => d.y < h * 0.76 && d.a > 0.02);
+          for (const d of winDrops) {
+            d.y += d.vy; d.x -= 0.15; d.a -= 0.003;
+            winFxCtx.strokeStyle = `rgba(214,226,250,${d.a.toFixed(2)})`;
+            winFxCtx.beginPath(); winFxCtx.moveTo(d.x, d.y); winFxCtx.lineTo(d.x - 1.4, d.y + d.len); winFxCtx.stroke();
+          }
+          if (Math.random() < 0.25) winSteam.push({ x: w * (0.36 + Math.random() * 0.05), y: h * 0.76, vy: -0.6 - Math.random() * 0.5, r: 5 + Math.random() * 6, a: 0.28 });
+          winSteam = winSteam.filter(s => s.a > 0.02 && s.y > h * 0.45);
+          for (const s of winSteam) {
+            s.y += s.vy; s.r += 0.15; s.a -= 0.005;
+            const g = winFxCtx.createRadialGradient(s.x, s.y, 1, s.x, s.y, s.r);
+            g.addColorStop(0, `rgba(247,240,227,${s.a.toFixed(2)})`);
+            g.addColorStop(1, 'rgba(247,240,227,0)');
+            winFxCtx.fillStyle = g; winFxCtx.beginPath(); winFxCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2); winFxCtx.fill();
+          }
+        }
+        requestAnimationFrame(animateWindowFx);
+      }
+      requestAnimationFrame(animateWindowFx);
+
+      function updateWinWarmth() {
+        const done = [winLamp, winCandle, winCurtains, winMocha, winSips > 0].filter(Boolean).length;
+        const pct = Math.round((done / 5) * 100);
+        document.getElementById('win-warmth-bar').style.transform = `scaleX(${done / 5})`;
+        document.getElementById('win-warmth-pct').textContent = `${pct}%`;
+      }
+
+      document.getElementById('btn-win-lamp').addEventListener('click', function () {
+        winLamp = !winLamp;
+        this.querySelector('.status-tag').textContent = winLamp ? 'WARM GLOW' : 'OFF';
+        this.classList.toggle('border-accent', winLamp);
+        document.getElementById('win-lamp-aura').style.opacity = winLamp ? '1' : '0';
+        playTone(587.33, 0.3, 0.03);
+        updateWinWarmth();
+      });
+      document.getElementById('btn-win-candle').addEventListener('click', function () {
+        winCandle = !winCandle;
+        this.querySelector('.status-tag').textContent = winCandle ? 'LIT' : 'UNLIT';
+        this.classList.toggle('border-accent', winCandle);
+        document.getElementById('win-candle-aura').style.opacity = winCandle ? '1' : '0';
+        playTone(659.25, 0.3, 0.03);
+        updateWinWarmth();
+      });
+      document.getElementById('btn-win-curtains').addEventListener('click', function () {
+        winCurtains = !winCurtains;
+        this.querySelector('.status-tag').textContent = winCurtains ? 'DRAWN' : 'OPEN';
+        this.classList.toggle('border-accent', winCurtains);
+        document.getElementById('win-curtain-left').style.transform = winCurtains ? 'scaleX(1.85)' : 'scaleX(0.15)';
+        document.getElementById('win-curtain-right').style.transform = winCurtains ? 'scaleX(1.85)' : 'scaleX(0.15)';
+        playTone(493.88, 0.3, 0.03);
+        updateWinWarmth();
+      });
+      document.getElementById('btn-win-mocha').addEventListener('click', function () {
+        winMocha = !winMocha;
+        this.querySelector('.status-tag').textContent = winMocha ? 'IN HAND' : 'ON DESK';
+        this.classList.toggle('border-accent', winMocha);
+        playTone(659.25, 0.3, 0.03);
+        updateWinWarmth();
+      });
+      document.getElementById('btn-win-sip').addEventListener('click', function () {
+        if (!winMocha) document.getElementById('btn-win-mocha').click();
+        if (winSips < 4) winSips += 1;
+        document.getElementById('win-sip-tag').textContent = winSips === 4 ? '4 / 4 WARM ♥' : `${winSips} / 4 SIPS`;
+        playTone(587.33 + winSips * 40, 0.3, 0.03);
+        updateWinWarmth();
+      });
+      document.getElementById('btn-win-breathe').addEventListener('click', () => {
+        const ring = document.getElementById('win-breathe-ring');
+        ring.style.opacity = '0.85';
+        ring.classList.add('breathing-active');
+        launchGoldEmbers();
+        playTone(523.25, 0.9, 0.03);
+      });
+      document.getElementById('win-lamp-hit').addEventListener('click', () => document.getElementById('btn-win-lamp').click());
+      document.getElementById('win-mug-hit').addEventListener('click', () => document.getElementById('btn-win-sip').click());
+      document.getElementById('win-glass-hit').addEventListener('click', triggerThunder);
+
+      // Egypt Weather Today
+      const egyptReadout = document.getElementById('egypt-weather-readout');
+      const egyptCities = {
+        cairo: { label: 'Cairo, Egypt', lat: 30.0444, lon: 31.2357, fallback: '16°C · Cool Rain & Evening Breeze' },
+        alexandria: { label: 'Alexandria, Egypt', lat: 31.2001, lon: 29.9187, fallback: '15°C · Coastal Rain & Gusts' }
+      };
+      async function loadEgyptWeather(key) {
+        const city = egyptCities[key] || egyptCities.cairo;
+        document.querySelectorAll('.egypt-city-btn').forEach(b => {
+          const active = b.getAttribute('data-egypt-city') === key;
+          b.classList.toggle('border-accent', active);
+          b.classList.toggle('text-accent-soft', active);
+        });
+        egyptReadout.textContent = `${city.label} · ${city.fallback}`;
+        try {
+          const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${city.lat}&longitude=${city.lon}&current=temperature_2m,wind_speed_10m`);
+          if (!res.ok) return;
+          const d = await res.json();
+          if (d && d.current) egyptReadout.textContent = `${city.label} · ${Math.round(d.current.temperature_2m)}°C · Wind ${Math.round(d.current.wind_speed_10m)} km/h`;
+        } catch (e) {}
+      }
+      document.querySelectorAll('.egypt-city-btn').forEach(b => b.addEventListener('click', () => loadEgyptWeather(b.getAttribute('data-egypt-city'))));
+      loadEgyptWeather('cairo');
+
+      // 3. White Mocha Station
+      const coffeeFxCanvas = document.getElementById('coffee-fx-canvas');
+      const coffeeFxCtx = coffeeFxCanvas ? coffeeFxCanvas.getContext('2d') : null;
+      let currentBrew = null, hasMilk = false, hasSugar = false, hasHeart = false, isStirred = false, sipsTaken = 0, pourFrames = 0;
+      let coffeeSteam = [], coffeeDrops = [];
+
+      function resizeCoffeeFx() {
+        if (!coffeeFxCanvas) return;
+        coffeeFxCanvas.width = coffeeFxCanvas.offsetWidth || 420;
+        coffeeFxCanvas.height = coffeeFxCanvas.offsetHeight || 315;
+      }
+
+      function animateCoffeeFx() {
+        if (coffeeFxCtx && coffeeFxCanvas && activeRoom === 'coffee') {
+          const w = coffeeFxCanvas.width, h = coffeeFxCanvas.height;
+          coffeeFxCtx.clearRect(0, 0, w, h);
+          if (Math.random() < 0.35) coffeeDrops.push({ x: w * (0.64 + Math.random() * 0.34), y: h * 0.04, vy: 1.7 + Math.random() * 1.4, len: 8 + Math.random() * 10, a: 0.45 });
+          coffeeDrops = coffeeDrops.filter(d => d.y < h * 0.68 && d.a > 0.02);
+          for (const d of coffeeDrops) {
+            d.y += d.vy; d.x -= 0.16; d.a -= 0.003;
+            coffeeFxCtx.strokeStyle = `rgba(214,226,250,${d.a.toFixed(2)})`;
+            coffeeFxCtx.beginPath(); coffeeFxCtx.moveTo(d.x, d.y); coffeeFxCtx.lineTo(d.x - 1.4, d.y + d.len); coffeeFxCtx.stroke();
+          }
+          if (pourFrames > 0) {
+            pourFrames -= 1;
+            coffeeFxCtx.strokeStyle = '#D8B994';
+            coffeeFxCtx.lineWidth = 4;
+            coffeeFxCtx.beginPath(); coffeeFxCtx.moveTo(w * 0.495, 0); coffeeFxCtx.lineTo(w * 0.495, h * 0.53); coffeeFxCtx.stroke();
+          }
+          if (currentBrew && Math.random() < 0.3) {
+            coffeeSteam.push({ x: w * (0.45 + Math.random() * 0.09), y: h * 0.525, vy: -0.65 - Math.random() * 0.5, r: 7 + Math.random() * 8, a: 0.28 });
+          }
+          coffeeSteam = coffeeSteam.filter(s => s.a > 0.02 && s.y > h * 0.15);
+          for (const s of coffeeSteam) {
+            s.y += s.vy; s.r += 0.2; s.a -= 0.005;
+            const g = coffeeFxCtx.createRadialGradient(s.x, s.y, 1, s.x, s.y, s.r);
+            g.addColorStop(0, `rgba(247,240,227,${s.a.toFixed(2)})`);
+            g.addColorStop(1, 'rgba(247,240,227,0)');
+            coffeeFxCtx.fillStyle = g; coffeeFxCtx.beginPath(); coffeeFxCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2); coffeeFxCtx.fill();
+          }
+        }
+        requestAnimationFrame(animateCoffeeFx);
+      }
+      requestAnimationFrame(animateCoffeeFx);
+
+      function updateCoffeeUI() {
+        let score = (currentBrew ? 30 : 0) + (hasMilk ? 15 : 0) + (hasSugar ? 10 : 0) + (hasHeart ? 15 : 0) + (isStirred ? 10 : 0) + Math.min(sipsTaken, 3) * 5;
+        score = Math.min(100, score);
+        const temp = currentBrew ? (72 - sipsTaken + (isStirred ? 1 : 0)) : 22;
+        document.getElementById('coffee-warmth-bar').style.transform = `scaleX(${score / 100})`;
+        document.getElementById('coffee-warmth-pct').textContent = `${score}%`;
+        document.getElementById('coffee-temp').textContent = `${temp}°C`;
+        document.getElementById('cup-status-badge').textContent = currentBrew ? `${currentBrew.toUpperCase()} READY` : 'EMPTY MUG — READY TO BREW';
+      }
+
+      document.querySelectorAll('.brew-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentBrew = btn.getAttribute('data-brew');
+          pourFrames = 32;
+          document.getElementById('mug-liquid-overlay').style.opacity = '1';
+          document.querySelectorAll('#panel-coffee button[disabled]').forEach(b => { b.disabled = false; });
+          if (currentBrew === 'white mocha') { hasMilk = true; document.getElementById('milk-swirl').setAttribute('opacity', '0.85'); }
+          playTone(440, 0.35, 0.03);
+          updateCoffeeUI();
+        });
+      });
+      document.getElementById('btn-add-milk').addEventListener('click', () => { hasMilk = true; document.getElementById('milk-swirl').setAttribute('opacity', '0.85'); playTone(587.33, 0.25, 0.025); updateCoffeeUI(); });
+      document.getElementById('btn-add-sugar').addEventListener('click', () => { hasSugar = true; playTone(659.25, 0.25, 0.025); updateCoffeeUI(); });
+      document.getElementById('btn-add-heart').addEventListener('click', () => { hasHeart = true; document.getElementById('foam-heart').setAttribute('opacity', '0.95'); playTone(783.99, 0.3, 0.03); updateCoffeeUI(); });
+      document.getElementById('btn-stir').addEventListener('click', () => { isStirred = true; playTone(523.25, 0.25, 0.025); updateCoffeeUI(); });
+      function takeCoffeeSip() {
+        if (!currentBrew || sipsTaken >= 3) return;
+        sipsTaken += 1;
+        document.getElementById('btn-take-sip').textContent = `TAKE A SIP (${sipsTaken}/3)`;
+        launchGoldEmbers();
+        playTone(587.33 + sipsTaken * 60, 0.3, 0.03);
+        updateCoffeeUI();
+      }
+      document.getElementById('btn-take-sip').addEventListener('click', takeCoffeeSip);
+      document.getElementById('coffee-mug-hit').addEventListener('click', takeCoffeeSip);
+      document.getElementById('coffee-win-hit').addEventListener('click', triggerThunder);
+      document.getElementById('btn-enjoy-coffee').addEventListener('click', () => {
+        document.getElementById('cozy-rest-note').classList.remove('hidden');
+        launchGoldEmbers();
+        playTone(783.99, 0.7, 0.03);
+      });
+
+      // 4. Cozy Fireplace & Hearth
+      const sparksCanvas = document.getElementById('hearth-sparks-canvas');
+      const sparksCtx = sparksCanvas ? sparksCanvas.getContext('2d') : null;
+      let woodLogs = 1, maxLogs = 5, stokeBoost = 0, sparks = [], plumes = [], fanTimer = null, hearthRain = false;
+
+      function resizeSparks() {
+        if (!sparksCanvas) return;
+        sparksCanvas.width = sparksCanvas.offsetWidth || 340;
+        sparksCanvas.height = sparksCanvas.offsetHeight || 260;
+      }
+
+      function spawnSparks(n) {
+        if (!sparksCanvas) return;
+        const w = sparksCanvas.width, h = sparksCanvas.height;
+        if (n > 8) stokeBoost = 1.0;
+        for (let i = 0; i < n; i++) {
+          sparks.push({ x: w * (0.43 + Math.random() * 0.14), y: h * 0.7, vx: (Math.random() - 0.5) * 1.4, vy: -1.3 - Math.random() * 2.2, r: 1 + Math.random() * 1.8, a: 0.95 });
+        }
+      }
+
+      function animateSparks() {
+        if (sparksCtx && sparksCanvas && activeRoom === 'fireplace') {
+          const w = sparksCanvas.width, h = sparksCanvas.height;
+          sparksCtx.clearRect(0, 0, w, h);
+          stokeBoost = Math.max(0, stokeBoost - 0.025);
+          const rate = 2 + Math.floor(woodLogs + stokeBoost * 4);
+          for (let i = 0; i < rate; i++) {
+            const pwr = 0.55 + (woodLogs / maxLogs) * 0.65 + stokeBoost * 0.3;
+            plumes.push({ x: w * 0.5 + (Math.random() - 0.5) * w * 0.12, y: h * 0.71, vx: (Math.random() - 0.5) * 0.4, vy: -(1 + Math.random() * 1.3) * pwr, r: (10 + Math.random() * 12) * pwr, life: 1.0 });
+          }
+          sparksCtx.globalCompositeOperation = 'lighter';
+          plumes = plumes.filter(f => f.life > 0.05 && f.r > 1.5);
+          for (const f of plumes) {
+            f.x += f.vx; f.y += f.vy; f.r *= 0.97; f.life -= 0.026;
+            const g = sparksCtx.createRadialGradient(f.x, f.y, 1, f.x, f.y, f.r);
+            g.addColorStop(0, `rgba(255,220,140,${(f.life * 0.65).toFixed(2)})`);
+            g.addColorStop(0.5, `rgba(235,102,32,${(f.life * 0.4).toFixed(2)})`);
+            g.addColorStop(1, 'rgba(160,40,12,0)');
+            sparksCtx.fillStyle = g; sparksCtx.beginPath(); sparksCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2); sparksCtx.fill();
+          }
+          sparks = sparks.filter(s => s.a > 0.03 && s.y > h * 0.2);
+          for (const s of sparks) {
+            s.x += s.vx; s.y += s.vy; s.a -= 0.014;
+            sparksCtx.fillStyle = `rgba(255,240,184,${s.a.toFixed(2)})`;
+            sparksCtx.beginPath(); sparksCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2); sparksCtx.fill();
+          }
+          sparksCtx.globalCompositeOperation = 'source-over';
+        }
+        requestAnimationFrame(animateSparks);
+      }
+      requestAnimationFrame(animateSparks);
+
+      function updateHearthUI() {
+        const pct = Math.round((woodLogs / maxLogs) * 100);
+        const temp = 21 + Math.round((woodLogs / maxLogs) * 11);
+        document.getElementById('fire-aura').style.opacity = (0.28 + (woodLogs / maxLogs) * 0.65).toFixed(2);
+        document.getElementById('hearth-warmth-bar').style.transform = `scaleX(${woodLogs / maxLogs})`;
+        document.getElementById('hearth-warmth-pct').textContent = `${pct}%`;
+        document.getElementById('hearth-temp').textContent = `${temp}°C`;
+        document.getElementById('wood-count-tag').textContent = `${woodLogs} / ${maxLogs} LOGS`;
+        document.getElementById('hearth-status').textContent = woodLogs === maxLogs ? 'ROARING COZY FIRE — PURE EVENING WARMTH' : `${woodLogs} LOGS BURNING — ADD WOOD TO WARM UP`;
+      }
+
+      function addWood() {
+        const log = document.getElementById('flying-log');
+        if (log) {
+          log.style.transition = 'none';
+          log.style.opacity = '1';
+          log.style.transform = 'translate(0,0) rotate(-12deg)';
+          void log.offsetWidth;
+          log.style.transition = 'transform 420ms ease, opacity 180ms ease 240ms';
+          log.style.transform = 'translate(185%, -140%) rotate(22deg)';
+          log.style.opacity = '0';
+        }
+        if (woodLogs < maxLogs) woodLogs += 1;
+        setTimeout(() => { spawnSparks(22); updateHearthUI(); playTone(145, 0.16, 0.05); }, 220);
+      }
+
+      document.getElementById('btn-add-wood').addEventListener('click', addWood);
+      document.getElementById('wood-basket-hit').addEventListener('click', addWood);
+      document.getElementById('btn-stoke-fire').addEventListener('click', () => { spawnSparks(26); playTone(220, 0.2, 0.03); });
+      const fanBtn = document.getElementById('btn-fan-fire');
+      function startFan() {
+        stokeBoost = 1.0; spawnSparks(16);
+        document.getElementById('fan-tag').textContent = 'BLOWING...';
+        if (fanTimer) clearInterval(fanTimer);
+        fanTimer = setInterval(() => { stokeBoost = 1.0; spawnSparks(10); }, 160);
+      }
+      function stopFan() {
+        if (fanTimer) { clearInterval(fanTimer); fanTimer = null; }
+        document.getElementById('fan-tag').textContent = 'HOLD / TAP';
+      }
+      fanBtn.addEventListener('pointerdown', startFan);
+      fanBtn.addEventListener('pointerup', stopFan);
+      fanBtn.addEventListener('pointerleave', stopFan);
+      document.getElementById('flame-group').addEventListener('pointerdown', startFan);
+      document.getElementById('flame-group').addEventListener('pointerup', stopFan);
+
+      document.getElementById('btn-hearth-rain').addEventListener('click', function () {
+        hearthRain = !hearthRain;
+        document.getElementById('hearth-rain-tag').textContent = hearthRain ? 'SOFT RAIN' : 'OFF';
+        if (rainGain && audioCtx && !isMuted) rainGain.gain.setTargetAtTime(hearthRain ? 0.14 : 0.08, audioCtx.currentTime, 0.25);
+        playTone(440, 0.25, 0.025);
+      });
+      document.getElementById('mantel-candles-hit').addEventListener('click', () => {
+        const c = document.getElementById('candle-shimmer');
+        c.style.opacity = c.style.opacity === '0.05' ? '0.75' : '0.05';
+        playTone(659.25, 0.25, 0.02);
+      });
+      document.getElementById('btn-hearth-rest').addEventListener('click', () => {
+        document.getElementById('hearth-note-card').classList.remove('hidden');
+        launchGoldEmbers();
+        playTone(783.99, 0.7, 0.03);
+      });
+
+      // 5. Final Letter
+      document.getElementById('btn-celebrate-letter').addEventListener('click', () => {
+        launchGoldEmbers();
+        playTone(783.99, 0.8, 0.035);
+      });
+
+      document.getElementById('global-reset-btn').addEventListener('click', () => {
+        woodLogs = 1; updateHearthUI();
+        currentBrew = null; hasMilk = false; hasSugar = false; hasHeart = false; isStirred = false; sipsTaken = 0;
+        document.getElementById('mug-liquid-overlay').style.opacity = '0';
+        updateCoffeeUI();
+        switchRoom('dossier');
+      });
+    })();
+  </script>
+
+
+</body></html>
